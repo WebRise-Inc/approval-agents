@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-14",
+  "site": "approvalagents.ca",
+  "method": "Native Dia incognito; actual public page captures, cropped to exclude browser chrome and private account controls",
+  "captures": [
+    {
+      "url": "https://approvalagents.ca/book",
+      "observed_at": "2026-12-14T14:30:50.462Z",
+      "environment": "public production in native Dia incognito",
+      "viewport": {
+        "width": 1280,
+        "height": 844
+      },
+      "public_file": "production-desktop-1280.png"
+    },
+    {
+      "url": "https://approvalagents.ca/book",
+      "observed_at": "2026-12-14T14:30:57.518Z",
+      "environment": "public production in native Dia incognito",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "public_file": "production-mobile-390.png"
+    }
+  ],
+  "visual_review": "Both captured viewport images reviewed. Main content and navigation are visible without a material clipping issue in these sampled views. This is a visual review, not a measured DOM overflow or full accessibility audit.",
+  "scope_limits": [
+    "No customer information entered or form submitted",
+    "No purchases, bookings, email, CMS or account changes",
+    "Screenshots describe the production baseline at capture time; they do not establish release of this review branch",
+    "Search account data and account screenshots are excluded"
+  ]
+}
