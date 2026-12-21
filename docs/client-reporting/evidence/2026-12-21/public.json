@@ -1,0 +1,197 @@
+{
+  "date": "2026-12-21",
+  "environment": "production",
+  "captured_at": "2026-12-21T14:07:14+00:00",
+  "scope": "Public HTTP responses and HTML source. Redirects were requested without following them automatically. No forms were submitted or appointments made.",
+  "base_sha": "8e4c793ce2e4c50d1079d0dcc3bcc42aad38f95b",
+  "requests": [
+    {
+      "url": "https://approvalagents.ca/",
+      "method": "GET",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "title": "Car Search & Auto Financing | Approval Agents",
+      "description": "Find your next car with Approval Agents. Share your vehicle needs and budget to explore car and financing options, or book a free consultation.",
+      "canonical": [
+        "https://approvalagents.ca"
+      ],
+      "open_graph_url": "https://approvalagents.ca",
+      "robots_meta": null,
+      "h1_count": 1,
+      "internal_links": [
+        "#apply",
+        "#deliveries",
+        "#faq",
+        "#process",
+        "#situations",
+        "#top",
+        "/book",
+        "/privacy"
+      ],
+      "unresolved_page_or_fragment_links": []
+    },
+    {
+      "url": "https://approvalagents.ca/book",
+      "method": "GET",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "title": "Book a Free Consultation | Approval Agents",
+      "description": "Meet Approval Agents in 27 seconds, then book a free 15-minute consultation to talk about your next car, your budget, and your financing options.",
+      "canonical": [
+        "https://approvalagents.ca/book"
+      ],
+      "open_graph_url": "https://approvalagents.ca/book",
+      "robots_meta": null,
+      "h1_count": 1,
+      "internal_links": [
+        "#book-a-time",
+        "#watch",
+        "/",
+        "/privacy",
+        "/video/approval-agents-vsl.mp4"
+      ],
+      "unresolved_page_or_fragment_links": [],
+      "booking_section_links": 2,
+      "external_booking_link_present": true,
+      "calendar_container_present": true
+    },
+    {
+      "url": "https://approvalagents.ca/privacy",
+      "method": "GET",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "title": "Privacy Policy | Approval Agents",
+      "description": "Learn what personal information Approval Agents collects, how it is used and shared, and how to make a privacy request.",
+      "canonical": [
+        "https://approvalagents.ca/privacy"
+      ],
+      "open_graph_url": "https://approvalagents.ca/privacy",
+      "robots_meta": null,
+      "h1_count": 1,
+      "internal_links": [
+        "#choices",
+        "#contact",
+        "#information",
+        "#privacy-content",
+        "#retention",
+        "#rights",
+        "#scope",
+        "#sharing",
+        "#use",
+        "/",
+        "/#apply",
+        "/#faq",
+        "/privacy"
+      ],
+      "unresolved_page_or_fragment_links": []
+    },
+    {
+      "url": "https://approvalagents.ca/robots.txt",
+      "method": "GET",
+      "status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "directives": [
+        "User-Agent: *",
+        "Allow: /",
+        "Sitemap: https://approvalagents.ca/sitemap.xml"
+      ]
+    },
+    {
+      "url": "https://approvalagents.ca/sitemap.xml",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/xml",
+      "urls": [
+        "https://approvalagents.ca/",
+        "https://approvalagents.ca/book",
+        "https://approvalagents.ca/privacy"
+      ]
+    },
+    {
+      "url": "https://www.approvalagents.ca/",
+      "method": "GET",
+      "status": 308,
+      "content_type": "text/plain",
+      "location": "https://approvalagents.ca/"
+    },
+    {
+      "url": "https://www.approvalagents.ca/book?utm_source=seo_review",
+      "method": "GET",
+      "status": 308,
+      "content_type": "text/plain",
+      "location": "https://approvalagents.ca/book?utm_source=seo_review"
+    },
+    {
+      "url": "https://www.approvalagents.ca/privacy",
+      "method": "GET",
+      "status": 308,
+      "content_type": "text/plain",
+      "location": "https://approvalagents.ca/privacy"
+    },
+    {
+      "url": "https://approvalagents.ca/book?utm_source=seo_review",
+      "method": "GET",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "canonical": [
+        "https://approvalagents.ca/book"
+      ]
+    },
+    {
+      "url": "https://approvalagents.ca/weekly-review-missing-page",
+      "method": "GET",
+      "status": 404,
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://approvalagents.ca/video/approval-agents-vsl.mp4",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "video/mp4",
+      "referenced_on_booking_page": true
+    },
+    {
+      "url": "https://approvalagents.ca/video/approval-agents-poster.jpg",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "image/jpeg",
+      "referenced_on_booking_page": true
+    },
+    {
+      "url": "https://approvalagents.ca/approval-horizontal-logo.svg",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "image/svg+xml",
+      "referenced_on_booking_page": true
+    },
+    {
+      "url": "https://approvalagents.ca/agent-approvals-routing.webp",
+      "method": "GET",
+      "status": 200,
+      "content_type": "image/webp",
+      "bytes": 867716,
+      "sha256": "ea954257dc0c899605cf30049425957149d31951a63192d4134f8f611b2eacba",
+      "matches_repository": true,
+      "homepage_attributes": {
+        "width": "1672",
+        "height": "941",
+        "loading": "lazy",
+        "decoding": "async"
+      }
+    }
+  ],
+  "checks": {
+    "all_page_and_fragment_links_resolve": true,
+    "metadata_and_canonicals": true,
+    "home_links_to_application_and_booking": true,
+    "booking_links_and_calendar_container": true,
+    "robots": true,
+    "sitemap": true,
+    "www_to_apex_and_booking_query_retention": true,
+    "tagged_booking_uses_clean_canonical": true,
+    "missing_route_returns_404": true,
+    "media_and_logo_available": true,
+    "homepage_illustration_matches_source": true
+  },
+  "completed_at": "2026-12-21T14:07:17+00:00"
+}
