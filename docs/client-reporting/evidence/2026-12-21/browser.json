@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-21",
+  "engine": "Playwright WebKit",
+  "scope": "Public production except explicitly labeled local candidate images. CSS pixel sizes. No form submissions.",
+  "views": [
+    {
+      "label": "production-desktop-1280",
+      "url": "https://approvalagents.ca/",
+      "viewport": {
+        "width": 1280,
+        "height": 844
+      },
+      "at": "2026-12-21T14:14:30.633Z"
+    },
+    {
+      "label": "production-mobile-390",
+      "url": "https://approvalagents.ca/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "at": "2026-12-21T14:14:31.345Z"
+    }
+  ]
+}
